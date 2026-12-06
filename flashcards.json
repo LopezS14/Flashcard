@@ -1,0 +1,56 @@
+[
+    {
+        "id": "1796542038988906173",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "¿Qué es ISO 14001?",
+        "respuesta": "ISO 14001  es cuidar el medio ambiente desde la empresa.",
+        "opciones": [],
+        "explicacion": ""
+    },
+    {
+        "id": "1796542121776414725",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "Política ambiental de Griffith Foods",
+        "respuesta": "La politíca ambiental de grifit , es proteger el medio ambiente para cuidar el bienestar de las generaciones presentes y futuras.",
+        "opciones": [],
+        "explicacion": ""
+    },
+    {
+        "id": "1796542263892014238",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "¿Qué son los impactos ambientales?",
+        "respuesta": "Los impactos ambientales son la consecuencia que nuestras actividades producen en el medio ambiente.",
+        "opciones": [],
+        "explicacion": ""
+    },
+    {
+        "id": "1796542504021131089",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "¿Cuáles son los controles operacionales?",
+        "respuesta": "Son las acciones que se realizan para controlar los aspectos ambientales y evitar problemas.",
+        "opciones": [],
+        "explicacion": ""
+    },
+    {
+        "id": "1796542634758392645",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "¿Cuáles son los 14 proceso de grifit?",
+        "respuesta": "Los 14 procesos de grifit son: Directivo, gestion, investigacion, planeacion, almacenamiento,produccion, empaquetado, despacho, capital humano,mantenimiento e higiene, finanzas, IT y Calidad",
+        "opciones": [],
+        "explicacion": ""
+    },
+    {
+        "id": "1796542698362161784",
+        "tema": "REPASO",
+        "tipo": "Pregunta abierta",
+        "pregunta": "DÓNDE ENCUENTRAS TUS RESPONSABILIDADES AMBIENTALES?",
+        "respuesta": "MIS RESPONSABILIDADES AMBIENTALES LAS ENCUENTRO EN MI DESCRIPCIÓN DEL PUESTO",
+        "opciones": [],
+        "explicacion": ""
+    }
+]
